@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carolina Gonzalez-Cavazos | Computational Biologist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav-header" id="navbar">
+    <nav class="nav-inner">
+      <span class="nav-logo">CGC</span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#presentations">Talks</a></li>
+        <li><a href="#honors">Honors</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Staff Scientist &mdash; Scripps Research Institute</p>
+      <h1 class="hero-name">Carolina<br>Gonzalez-Cavazos</h1>
+      <p class="hero-tagline">
+        Computational biologist building interpretable graph neural network models
+        on biomedical knowledge graphs to accelerate drug repositioning.
+      </p>
+      <div class="hero-ctas">
+        <a href="mailto:agonzalez@scripps.edu" class="btn btn-primary">Get in Touch</a>
+        <a href="#publications" class="btn btn-outline">View Publications</a>
+      </div>
+      <div class="hero-socials">
+        <a href="mailto:agonzalez@scripps.edu" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/carolinagonzalezcavazos" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://github.com/Carolina1396" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-graphic" aria-hidden="true">
+      <div class="graph-nodes">
+        <div class="node n1"></div>
+        <div class="node n2"></div>
+        <div class="node n3"></div>
+        <div class="node n4"></div>
+        <div class="node n5"></div>
+        <svg class="edges" viewBox="0 0 300 300">
+          <line x1="150" y1="150" x2="60"  y2="60"  />
+          <line x1="150" y1="150" x2="240" y2="80"  />
+          <line x1="150" y1="150" x2="220" y2="220" />
+          <line x1="150" y1="150" x2="70"  y2="230" />
+          <line x1="60"  y1="60"  x2="240" y2="80"  />
+          <line x1="240" y1="80"  x2="220" y2="220" />
+          <line x1="220" y1="220" x2="70"  y2="230" />
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">About</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I am a Staff Scientist at <strong>The Scripps Research Institute</strong> in La Jolla, CA,
+            working in the lab of Dr. Andrew Su. My research sits at the intersection of
+            <strong>machine learning, knowledge graphs, and biomedical data integration</strong>,
+            with a focus on drug repositioning — finding new therapeutic uses for existing drugs.
+          </p>
+          <p>
+            I completed my Ph.D. in Computational Biology at Scripps Research (2025), where my
+            thesis introduced interpretable Graph Neural Network models operating on large-scale
+            biomedical knowledge graphs. My work has been recognized with the
+            <strong>Best Presentation and Best Paper Awards</strong> at LatinX in AI @ NeurIPS 2023.
+          </p>
+          <p>
+            I am passionate about making AI models explainable and actionable for biomedical
+            discovery, and about mentoring the next generation of computational scientists.
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-number">9</span>
+            <span class="stat-label">Publications</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">11</span>
+            <span class="stat-label">Presentations</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">3</span>
+            <span class="stat-label">Awards</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">5+</span>
+            <span class="stat-label">Years Research</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="edu-cards">
+        <div class="edu-card">
+          <div class="edu-icon">&#127891;</div>
+          <div>
+            <h3>Ph.D. in Computational Biology</h3>
+            <p>The Scripps Research Institute &middot; La Jolla, CA &middot; 2020&ndash;2025</p>
+            <p class="edu-thesis">Thesis: Enhancing Drug Repositioning with Interpretable Graph Neural Network Models on Biomedical Knowledge Graphs</p>
+          </div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-icon">&#127891;</div>
+          <div>
+            <h3>B.S. in Genomics and Biotechnology</h3>
+            <p>Universidad Autonoma de Nuevo Leon &middot; Mexico &middot; 2013&ndash;2019</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <h2 class="section-title">Research Experience</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Feb 2026 &ndash; Present</div>
+          <div class="timeline-content">
+            <h3>Staff Scientist</h3>
+            <p class="timeline-org">Scripps Research Institute &middot; La Jolla, CA</p>
+            <p>Continuing research in knowledge graph-based drug repositioning and biomedical AI in the Su Lab.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">May 2025 &ndash; Dec 2025</div>
+          <div class="timeline-content">
+            <h3>Postdoctoral Researcher</h3>
+            <p class="timeline-org">Scripps Research Institute &middot; La Jolla, CA</p>
+            <p>Implemented a knowledge graph–based link prediction framework for the <strong>EveryCure initiative</strong> to identify novel drug–disease associations.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Summer 2024</div>
+          <div class="timeline-content">
+            <h3>Data Engineer Research Fellow</h3>
+            <p class="timeline-org">Gosset AI &middot; San Francisco, CA</p>
+            <p>Developed a comprehensive biomedical knowledge graph by integrating structured data sources and unstructured clinical trial documents using advanced NLP. Implemented harmonization protocols across all integrated datasets.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Sep 2019 &ndash; Mar 2020</div>
+          <div class="timeline-content">
+            <h3>Visiting Undergraduate Researcher (VURP)</h3>
+            <p class="timeline-org">California Institute of Technology &middot; Pasadena, CA</p>
+            <p>Tissue-specific neuropeptide regulation in <em>C. elegans</em> dauer development. Advisor: Paul Sternberg, PhD.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Summer 2019</div>
+          <div class="timeline-content">
+            <h3>SURF Fellow</h3>
+            <p class="timeline-org">California Institute of Technology &middot; Pasadena, CA</p>
+            <p>Effects of Autism Spectrum Disorder (ASD)-associated mutations in <em>C. elegans</em>.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Dec 2017 &ndash; May 2018</div>
+          <div class="timeline-content">
+            <h3>Clinical Research Technician</h3>
+            <p class="timeline-org">Viategenesis &middot; Monterrey, MX</p>
+            <p>Analysis of <em>VHL</em> mutations in Mexican patients with renal cell carcinoma. Predictive deep learning model for <em>KRAS/NRAS/BRAF</em> mutations in metastatic colorectal cancer.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Summer 2016</div>
+          <div class="timeline-content">
+            <h3>CPRIT-CURE Summer Researcher</h3>
+            <p class="timeline-org">MD Anderson Cancer Center &middot; Houston, TX</p>
+            <p>Sex-specific function of epithelial STAT3 signaling in K-ras mutant lung cancer.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+
+        <div class="skill-group">
+          <h3>Programming</h3>
+          <div class="tag-list">
+            <span class="tag">Python</span>
+            <span class="tag">R</span>
+            <span class="tag">Command Line</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Graph Technologies</h3>
+          <div class="tag-list">
+            <span class="tag">Neo4j</span>
+            <span class="tag">Cypher</span>
+            <span class="tag">SPARQL</span>
+            <span class="tag">NetworkX</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Ontology &amp; Knowledge Graphs</h3>
+          <div class="tag-list">
+            <span class="tag">RDF</span>
+            <span class="tag">Biolink Model</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Data Science</h3>
+          <div class="tag-list">
+            <span class="tag">Pandas</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">SciPy</span>
+            <span class="tag">Tidyverse</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Machine Learning</h3>
+          <div class="tag-list">
+            <span class="tag">PyTorch</span>
+            <span class="tag">TensorFlow</span>
+            <span class="tag">PyTorch Geometric</span>
+            <span class="tag">Deep Graph Library</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Data Visualization</h3>
+          <div class="tag-list">
+            <span class="tag">Matplotlib</span>
+            <span class="tag">Seaborn</span>
+            <span class="tag">Plotly</span>
+            <span class="tag">Bokeh</span>
+            <span class="tag">ggplot2</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>MLOps</h3>
+          <div class="tag-list">
+            <span class="tag">Optuna</span>
+            <span class="tag">WandB</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section class="section section-alt" id="publications">
+    <div class="container">
+      <h2 class="section-title">Publications</h2>
+      <ol class="pub-list">
+
+        <li class="pub-item featured">
+          <div class="pub-badge">2026</div>
+          <div class="pub-body">
+            <p class="pub-title">A Case-Based Explainable Graph Neural Network Framework for Mechanistic Drug Repositioning</p>
+            <p class="pub-authors"><strong>Carolina Gonzalez-Cavazos</strong>, Roger Tu, Meghamala Sinha, Andrew I. Su</p>
+            <p class="pub-venue">Bioinformatics</p>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-badge">2024</div>
+          <div class="pub-body">
+            <p class="pub-title">Weighted Ensemble Approach for Knowledge Graph Completion Improves Performance</p>
+            <p class="pub-authors">Meghamala Sinha, Roger Tu, <strong>Carolina Gonzalez-Cavazos</strong>, Andrew I. Su</p>
+            <p class="pub-venue">bioRxiv</p>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-badge">2023</div>
+          <div class="pub-body">
+            <p class="pub-title">Explaining Drug Repositioning: A Case-Based Reasoning Graph Neural Network Approach</p>
+            <p class="pub-authors"><strong>Carolina Gonzalez-Cavazos</strong>, Roger Tu, Meghamala Sinha, Andrew I. Su</p>
+            <p class="pub-venue">New Frontiers of AI for Drug Discovery and Development — NeurIPS 2023</p>
+            <span class="pub-award">&#127942; Best Paper Award</span>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-badge">2023</div>
+          <div class="pub-body">
+            <p class="pub-title">DrugMechDB: A Curated Database of Drug Mechanisms</p>
+            <p class="pub-authors"><strong>Carolina Gonzalez-Cavazos</strong>, Anna Tanska, Michael Mayers, Denise Carvalho-Silva, et al., Andrew I. Su</p>
+            <p class="pub-venue">Nature Scientific Data</p>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-badge">2023</div>
+          <div class="pub-body">
+            <p class="pub-title">Drug Repositioning using Consilience of Knowledge Graph Completion Methods</p>
+            <p class="pub-authors">Roger Tu, Meghamala Sinha, <strong>Carolina Gonzalez-Cavazos</strong>, Eric Hu, et al., Andrew I. Su</p>
+            <p class="pub-venue">bioRxiv</p>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-badge">2023</div>
+          <div class="pub-body">
+            <p class="pub-title">Wikidata Subsetting: Approaches, Tools, and Evaluation</p>
+            <p class="pub-authors">Seyed Hosseini B., Jose Labra G., Andra Waagmeester, <strong>Carolina Gonzalez</strong>, et al.</p>
+            <p class="pub-venue">Semantic Web</p>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-badge">2019</div>
+          <div class="pub-body">
+            <p class="pub-title">KRAS, NRAS, and BRAF Mutation Prevalence, Clinicopathological Association, and Their Application in a Predictive Model in Mexican Patients with Metastatic Colorectal Cancer</p>
+            <p class="pub-authors">Sanchez-Ibarra H., Jiang X., Gallegos-Gonzalez E., <strong>González-Cavazos A.</strong>, et al.</p>
+            <p class="pub-venue">PLOS ONE</p>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-badge">2019</div>
+          <div class="pub-body">
+            <p class="pub-title">Effects of ASD-Associated daf-18/PTEN Missense Variants on C. elegans Dauer Development</p>
+            <p class="pub-authors"><strong>González-Cavazos C.</strong>, Cao M., Wong W., Chai C., Sternberg PW</p>
+            <p class="pub-venue">microPublication Biology</p>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-badge">2018</div>
+          <div class="pub-body">
+            <p class="pub-title">Sex Specific Function of Epithelial STAT3 Signaling in Pathogenesis of K-ras Mutant Lung Cancer</p>
+            <p class="pub-authors">Mauricio S. Caetano, ..., <strong>Carolina Gonzalez Cavazos</strong>, ..., Seyed Javad Moghaddam</p>
+            <p class="pub-venue">Nature Communications</p>
+          </div>
+        </li>
+
+      </ol>
+    </div>
+  </section>
+
+  <!-- PRESENTATIONS -->
+  <section class="section" id="presentations">
+    <div class="container">
+      <h2 class="section-title">Conference Presentations</h2>
+      <div class="pres-grid">
+
+        <div class="pres-card talk">
+          <span class="pres-type">Talk</span>
+          <div>
+            <h3>The Knowledge Graph Conference</h3>
+            <p>Health Care and Life Sciences Symposium</p>
+            <span class="pres-year">2025</span>
+          </div>
+        </div>
+
+        <div class="pres-card poster">
+          <span class="pres-type">Poster</span>
+          <div>
+            <h3>9th Annual Frontiers in Therapeutics &amp; Diagnostics</h3>
+            <p>SoCal Association for Biomedical and Pharmaceutical Advancements</p>
+            <span class="pres-year">2025</span>
+          </div>
+        </div>
+
+        <div class="pres-card poster">
+          <span class="pres-type">Poster</span>
+          <div>
+            <h3>Graph Learning Workshop</h3>
+            <p>Stanford University</p>
+            <span class="pres-year">2024</span>
+          </div>
+        </div>
+
+        <div class="pres-card talk">
+          <span class="pres-type">Talk</span>
+          <div>
+            <h3>LatinX in AI Research Workshop</h3>
+            <p>Advances in Neural Information Processing Systems (NeurIPS)</p>
+            <span class="pres-year">2023</span>
+            <span class="pres-award">&#127942; Best Presentation Award</span>
+          </div>
+        </div>
+
+        <div class="pres-card poster">
+          <span class="pres-type">Poster</span>
+          <div>
+            <h3>New Frontiers in Graph Learning Workshop</h3>
+            <p>NeurIPS 2023</p>
+            <span class="pres-year">2023</span>
+          </div>
+        </div>
+
+        <div class="pres-card poster">
+          <span class="pres-type">Poster</span>
+          <div>
+            <h3>New Frontiers of AI for Drug Discovery and Development</h3>
+            <p>NeurIPS 2023</p>
+            <span class="pres-year">2023</span>
+          </div>
+        </div>
+
+        <div class="pres-card poster">
+          <span class="pres-type">Poster</span>
+          <div>
+            <h3>AI for Science: From Theory to Practice</h3>
+            <p>NeurIPS 2023</p>
+            <span class="pres-year">2023</span>
+          </div>
+        </div>
+
+        <div class="pres-card talk">
+          <span class="pres-type">Talk</span>
+          <div>
+            <h3>Biohackathon Paris</h3>
+            <p>ELIXIR — European life-sciences infrastructure</p>
+            <span class="pres-year">2022</span>
+          </div>
+        </div>
+
+        <div class="pres-card talk">
+          <span class="pres-type">Talk</span>
+          <div>
+            <h3>SURF Seminar Day</h3>
+            <p>California Institute of Technology</p>
+            <span class="pres-year">2019</span>
+          </div>
+        </div>
+
+        <div class="pres-card poster">
+          <span class="pres-type">Poster</span>
+          <div>
+            <h3>Onco-Nephrology Symposium</h3>
+            <p>MD Anderson Cancer Center</p>
+            <span class="pres-year">2018</span>
+          </div>
+        </div>
+
+        <div class="pres-card poster">
+          <span class="pres-type">Poster</span>
+          <div>
+            <h3>School of Medicine Research Symposium</h3>
+            <p>University of Texas Rio Grande Valley</p>
+            <span class="pres-year">2018</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HONORS -->
+  <section class="section section-alt" id="honors">
+    <div class="container">
+      <h2 class="section-title">Honors &amp; Teaching</h2>
+      <div class="honors-teaching-grid">
+
+        <div>
+          <h3 class="subsection-title">Academic Honors</h3>
+          <div class="honor-cards">
+            <div class="honor-card">
+              <div class="honor-icon">&#127942;</div>
+              <div>
+                <h4>Best Presentation Award</h4>
+                <p>LatinX in AI @ NeurIPS 2023</p>
+                <p class="honor-project"><em>Explaining Drug Repositioning: A Case-Based Reasoning GNN Approach</em></p>
+              </div>
+            </div>
+            <div class="honor-card">
+              <div class="honor-icon">&#127942;</div>
+              <div>
+                <h4>Best Paper Award</h4>
+                <p>LatinX in AI @ NeurIPS 2023</p>
+                <p class="honor-project"><em>Explaining Drug Repositioning: A Case-Based Reasoning GNN Approach</em></p>
+              </div>
+            </div>
+            <div class="honor-card">
+              <div class="honor-icon">&#127942;</div>
+              <div>
+                <h4>Outstanding Undergraduate Thesis Award</h4>
+                <p>Universidad Autonoma de Nuevo Leon, 2019</p>
+                <p class="honor-project"><em>Analysis of VHL mutations in Mexican patients with renal cell carcinoma</em></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="subsection-title">Teaching Experience</h3>
+          <div class="teach-list">
+            <div class="teach-item">
+              <span class="teach-badge">TA</span>
+              <div>
+                <h4>Advanced Data Science</h4>
+                <p>Scripps Research Institute &middot; Spring 2024</p>
+                <p>Recent advances in data science and their application in biomedical research</p>
+              </div>
+            </div>
+            <div class="teach-item">
+              <span class="teach-badge">TA</span>
+              <div>
+                <h4>Applied Bioinformatics and Computational Biology</h4>
+                <p>Scripps Research Institute &middot; Fall 2022</p>
+                <p>Fundamentals of RNA-Sequencing data analysis</p>
+              </div>
+            </div>
+            <div class="teach-item">
+              <span class="teach-badge">TA</span>
+              <div>
+                <h4>Fundamentals of Scientific Computing</h4>
+                <p>Scripps Research Institute &middot; Fall 2022</p>
+                <p>Introduction to command line tools and R programming</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container contact-container">
+      <h2 class="section-title">Get in Touch</h2>
+      <p class="contact-sub">I'm always open to research collaborations, speaking invitations, and interesting conversations about computational biology and AI.</p>
+      <a href="mailto:agonzalez@scripps.edu" class="btn btn-primary btn-lg">agonzalez@scripps.edu</a>
+      <div class="contact-links">
+        <a href="https://linkedin.com/in/carolinagonzalezcavazos" target="_blank" rel="noopener">LinkedIn</a>
+        <span>&middot;</span>
+        <a href="https://github.com/Carolina1396" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Carolina Gonzalez-Cavazos &middot; Built with HTML &amp; CSS &middot; Hosted on GitHub Pages</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
